@@ -1,0 +1,13 @@
+body { margin: 0; font-family: system-ui, sans-serif; color-scheme: light dark; }
+.voting { max-width: 640px; margin: 2rem auto; padding: 0 1rem; text-align: center; }
+.candidates { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.candidate { border: 3px solid #8884; border-radius: 12px; padding: 1rem; }
+.candidate-leading { border-color: #e8b84b; }
+.vote-count { font-size: 1.5rem; font-weight: 700; }
+.vote-actions { display: flex; justify-content: center; gap: 0.5rem; }
+.voting button { padding: 0.5rem 1.25rem; border: 1px solid #3b63e8; border-radius: 8px; background: transparent; color: inherit; cursor: pointer; }
+.vote-actions button:first-child { background: #3b63e8; color: #fff; }
+.voting button:hover:not(:disabled) { filter: brightness(1.15); }
+.voting button:disabled { opacity: 0.4; cursor: not-allowed; }
+.vote-bar { height: 16px; margin: 1.5rem 0 1rem; overflow: hidden; border-radius: 999px; background: #e8b84b; }
+.vote-bar-a { height: 100%; background: #3b63e8; transition: width 0.3s; }
